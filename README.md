@@ -2,7 +2,7 @@
 
 # Arda Karataş
 
-<sub>Open-Source Developer & Product Builder</sub>
+<sub>Developer & Open-Source Contributor</sub>
 
 <br/><br/>
 
@@ -20,24 +20,31 @@
 
 ---
 
-### ⚡ Projects
+### Projects
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/ardakrt/authly">Authly</a></h3>
-      <p>Windows-first, secure offline desktop authenticator designed for privacy, speed, and reliability.</p>
-      <p><code>TypeScript</code> • <code>Desktop App</code> • <code>Security</code></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ardakrt/fiyatver">FiyatVer</a></h3>
+      <p>Tracks daily new-car price lists across 42 brands in Turkey, with price history and tax/loan calculators (<a href="https://fiyatver.ardakaratas.com.tr">live</a>).</p>
+      <p><code>TypeScript</code> • <code>Web</code> • <code>Market Data</code></p>
     </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/ardakrt/strmly-player">Strmly Player</a></h3>
-      <p>Modern, responsive web-based video and media player interface built for smooth streaming performance.</p>
-      <p><code>TypeScript</code> • <code>Media Player</code> • <code>Web</code></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ardakrt/Authly-Rust">Authly</a></h3>
+      <p>Offline desktop 2FA authenticator for Windows and Linux, built with Tauri v2, Rust, and React.</p>
+      <p><code>Rust</code> • <code>Tauri</code> • <code>React</code></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ardakrt/strmly-player">Strmly</a></h3>
+      <p>Desktop IPTV player built with Electron, React, TypeScript, and FFmpeg.</p>
+      <p><code>TypeScript</code> • <code>Electron</code> • <code>FFmpeg</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/ardakrt/ardakaratas.com.tr">Portfolio</a></h3>
-      <p>Personal digital business card and minimalist portfolio built with React & Tailwind CSS.</p>
-      <p><code>React</code> • <code>TailwindCSS</code> • <code>Web</code></p>
+      <p>Personal site and digital card built with React, TypeScript, and Tailwind CSS (<a href="https://ardakaratas.com.tr">live</a>).</p>
+      <p><code>React</code> • <code>Tailwind CSS</code> • <code>Vite</code></p>
     </td>
   </tr>
 </table>
