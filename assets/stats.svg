@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Arda Karata&#351;&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 155, Total PRs: 48, Total Issues: 2, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 166, Total PRs: 48, Total Issues: 2, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 190.43498049846738;
+        stroke-dashoffset: 189.61628515311352;
       }
     }
   
@@ -176,7 +176,7 @@
         x="204.01"
         y="12.5"
         data-testid="commits"
-      >155</text>
+      >166</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -209,7 +209,7 @@
         x="204.01"
         y="12.5"
         data-testid="contribs"
-      >15</text>
+      >16</text>
     </g>
   </g>
     </svg>
