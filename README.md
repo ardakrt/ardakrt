@@ -1,84 +1,50 @@
-# Arda Karataş
+I’m **Arda Karataş**, a software developer based in Türkiye. I build desktop apps and web tools, mostly in Rust and TypeScript.
 
-**Software Developer & Open Source Contributor** · Türkiye
+I also contribute to the open source tools I use, from fixing Windows-specific bugs to translating interfaces and documentation into Turkish.
 
-I build native desktop applications and developer tools with **Rust** and **TypeScript**, with a focus on Windows 11 systems programming, privacy-respecting local software, and Turkish localization across open-source projects.
+### Selected projects
 
----
+<img src="assets/projects/authly.svg" width="28" height="28" align="middle" alt=""> &nbsp;**[Authly](https://github.com/ardakrt/Authly-Rust)** is an offline two-factor authenticator built with Tauri for Windows and Linux.
 
-## Featured Projects
+<img src="assets/projects/linkten.svg" width="28" height="28" align="middle" alt=""> &nbsp;**[Linkten](https://linkten.app/)** lets you download videos, extract audio or save just the clip you want.
 
-### [Smooth TR](https://github.com/ardakrt/Smooth-TR)
-**`Rust` · `Win32` · `DirectComposition` · `UI Automation`**
+<img src="assets/projects/strmly.svg" width="28" height="28" align="middle" alt=""> &nbsp;**[Strmly](https://github.com/ardakrt/strmly-player)** plays M3U playlists and Xtream Codes streams on Windows and Linux.
 
-An independently maintained, Turkish-first Windows 11 taskbar shell built on top of [`fursonek/smooth`](https://github.com/fursonek/smooth). Solves rigid taskbar layout and localization gaps with interactive drag-and-snap island placement, usage profiles (`Work`, `Gaming`, `Minimal`), portable JSON settings backups, privacy-sanitized local diagnostics (`--diagnose`), and an independent SHA-256-verified release channel.
+<img src="assets/projects/fiyatver.svg" width="28" height="28" align="middle" alt=""> &nbsp;**[FiyatVer](https://github.com/ardakrt/fiyatver)** tracks new car prices in Türkiye using daily price lists from 42 brands.
 
-### [Authly](https://github.com/ardakrt/Authly-Rust)
-**`Rust` · `Tauri v2` · `React` · `TypeScript`**
+<img src="assets/projects/smooth.png" width="28" height="28" align="middle" alt=""> &nbsp;**[Smooth TR](https://github.com/ardakrt/Smooth-TR)** is my Turkish edition of [Smooth](https://github.com/fursonek/smooth), with custom taskbar layouts for Windows 11.
 
-An offline desktop 2FA (TOTP) authenticator for Windows and Linux. Built for users who want fast, local-first credential management without cloud accounts or telemetry.
+<table><tr><td valign="top" width="46%">
 
-### [Strmly Player](https://github.com/ardakrt/strmly-player)
-**`TypeScript` · `Electron` · `React` · `FFmpeg`**
+### Latest releases
 
-A desktop IPTV and media player focused on smooth playback, clean channel discovery, and predictable desktop ergonomics.
+<!-- releases:start -->
+[Smooth TR v0.5.0-tr.2](https://github.com/ardakrt/Smooth-TR/releases/tag/v0.5.0-tr.2) · 31 Dec 2026
 
-### [FiyatVer](https://github.com/ardakrt/fiyatver) ([live](https://fiyatver.ardakaratas.com.tr))
-**`TypeScript` · `Web`**
+[Authly v1.0.2](https://github.com/ardakrt/Authly-Rust/releases/tag/v1.0.2) · 14 Dec 2026
 
-A market tracking and pricing analysis platform covering daily new-car price lists across 42 brands in Türkiye, including historical price trends and tax/loan calculators.
+[Strmly v1.8.1](https://github.com/ardakrt/strmly-player/releases/tag/v1.8.1) · 16 Aug 2026
+<!-- releases:end -->
 
-### [Personal Website](https://github.com/ardakrt/ardakaratas.com.tr) ([live](https://ardakaratas.com.tr))
-**`TypeScript` · `React` · `Tailwind CSS` · `Vite`**
+</td><td valign="top" width="54%">
 
-Minimalist personal website and digital developer card.
+### Merged upstream
 
----
+[OpenCodex #1703](https://github.com/lidge-jun/opencodex/pull/1703) · Fixed classifier routing in Auto Mode.
 
-## Open Source Contributions
+[OpenBot #1215](https://github.com/openbot-hub/openbot/pull/1215) · Fixed executable lookup on Windows.
 
-### Features, Bug Fixes & Windows Tooling
+[Smooth #109](https://github.com/fursonek/smooth/pull/109) · Added playback controls to taskbar previews.
 
-- **[Smooth](https://github.com/fursonek/smooth)** (`Rust` / `Windows 11`) — Added media playback controls directly to app window previews ([#109](https://github.com/fursonek/smooth/pull/109)), fixed duplicate screenshot animations in the pill ([#62](https://github.com/fursonek/smooth/pull/62)), and contributed full Turkish (`tr`) language support ([#36](https://github.com/fursonek/smooth/pull/36)).
-- **[OpenCodex](https://github.com/lidge-jun/opencodex)** (`TypeScript`) — Fixed Claude Auto Mode classifier provider affinity and added `classifierModel` support ([#1703](https://github.com/lidge-jun/opencodex/pull/1703)), alongside Turkish localization for the web dashboard and documentation ([#1235](https://github.com/lidge-jun/opencodex/pull/1235), [#1630](https://github.com/lidge-jun/opencodex/pull/1630), [#7565](https://github.com/lidge-jun/opencodex/pull/7565)).
-- **[OpenBot](https://github.com/openbot-hub/openbot)** (`TypeScript`) — Fixed Windows binary resolution and directory-mode handling in the development runner ([#1215](https://github.com/openbot-hub/openbot/pull/1215)), and completed Turkish localization across web, desktop, server, and mobile packages ([#1188](https://github.com/openbot-hub/openbot/pull/1188), [#1225](https://github.com/openbot-hub/openbot/pull/1225), [#1294](https://github.com/openbot-hub/openbot/pull/1294)).
+</td></tr></table>
 
-### Turkish Localization Across Desktop & Developer Tools
+<!-- stats:start -->
+Maintainers of **9 public repositories** have merged [**18 of my pull requests**](https://github.com/search?q=is%3Apr+author%3Aardakrt+is%3Amerged+-user%3Aardakrt+is%3Apublic&type=pullrequests), including Turkish translations for [Millennium](https://github.com/SteamClientHomebrew/Millennium/pull/1012), [OpenMouse](https://github.com/OpenMouse-Project/openmouse/pull/1065) and [Pilune](https://github.com/JunnDung/pilune/pull/25).
+<!-- stats:end -->
 
-- **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Complete Turkish (`tr`) catalog ([#2178](https://github.com/milind-soni/OpenMausBot/pull/2178), [#9392](https://github.com/milind-soni/OpenMausBot/pull/9392))
-- **[Millennium](https://github.com/SteamClientHomebrew/Millennium)** — Turkish interface strings ([#1012](https://github.com/SteamClientHomebrew/Millennium/pull/1012))
-- **[OpenMouse](https://github.com/OpenMouse-Project/openmouse)** — Turkish language support for the control application ([#1065](https://github.com/OpenMouse-Project/openmouse/pull/1065))
-- **[Pelagica](https://github.com/PelagicaApp/pelagica)** — Turkish translations and locale flag support ([#280](https://github.com/PelagicaApp/pelagica/pull/280), [`PelagicaApp/i18n#1`](https://github.com/PelagicaApp/i18n/pull/1))
-- **[Pilune](https://github.com/JunnDung/pilune)** — Turkish interface translation ([#25](https://github.com/JunnDung/pilune/pull/25))
-- **[ZapFast](https://github.com/crmne/zapfast)** (`Rust` / `egui`) — Turkish translation from [#1719](https://github.com/crmne/zapfast/pull/1719) (PR closed; changes integrated into `main` via commit [`b4acebe`](https://github.com/crmne/zapfast/commit/b4acebe1fdc43001d35914581714707c69a30c99) and shipped in [`v0.23.0`](https://github.com/crmne/zapfast/releases/tag/v0.23.0))
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
+  <img width="100%" src="assets/activity.svg" alt="Daily GitHub contributions over 31 days">
+</picture>
 
----
-
-## Tech Stack
-
-- **Languages:** Rust, TypeScript, JavaScript, Python, PowerShell
-- **Desktop & Systems:** Win32, DirectComposition, UI Automation, Tauri v2, Electron
-- **Web & Tooling:** React, Tailwind CSS, Vite, GitHub Actions, FFmpeg
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img height="175" src="assets/stats.svg" alt="Arda Karataş GitHub Stats" />
-  <img height="175" src="assets/top-langs.svg" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="assets/streak.svg" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub contributions over the last 31 days" />
-</p>
-
----
-
-## Contact
-
-[ardakaratas.com.tr](https://ardakaratas.com.tr) · [GitHub (@ardakrt)](https://github.com/ardakrt) · [X (@ardkaratas)](https://x.com/ardkaratas)
+[ardakaratas.com.tr](https://ardakaratas.com.tr/) · [X](https://x.com/ardkaratas) · [LinkedIn](https://www.linkedin.com/in/arda-karata%C5%9F-974782258/)
