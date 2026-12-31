@@ -20,6 +20,13 @@ def api(path):
         return json.load(stream)
 
 
+UPSTREAM = [
+    ("lidge-jun/opencodex", "OpenCodex", 1703, "Fixed classifier routing in Auto Mode."),
+    ("openbot-hub/openbot", "OpenBot", 1215, "Fixed executable lookup on Windows."),
+    ("fursonek/smooth", "Smooth", 109, "Added playback controls to taskbar previews."),
+]
+
+
 def releases():
     rows = []
     for slug, name in PROJECTS.items():
@@ -29,8 +36,17 @@ def releases():
             raise ValueError("Unexpected release for " + slug)
         published = date.fromisoformat(item["published_at"][:10])
         url = f"https://github.com/ardakrt/{slug}/releases/tag/{quote(tag)}"
-        rows.append((published, f"[{name} {tag}]({url}) · {published:%d %b %Y}"))
-    return "\n\n".join(line for _, line in sorted(rows, reverse=True))
+        rows.append((published, f'<a href="{url}">{name} {tag}</a> · {published:%d %b %Y}'))
+    entries = [
+        '<table>',
+        '<thead><tr><th align="left" width="340">Latest releases</th>'
+        '<th align="left" width="510">Merged upstream</th></tr></thead>',
+        '<tbody>',
+    ]
+    for (_, release), (repo, name, number, description) in zip(sorted(rows, reverse=True), UPSTREAM, strict=True):
+        pr = f'<a href="https://github.com/{repo}/pull/{number}">{name} #{number}</a>'
+        entries.append(f'<tr><td>{release}</td><td>{pr} · {description}</td></tr>')
+    return "\n".join(entries + ['</tbody></table>'])
 
 
 def stats():
@@ -47,8 +63,8 @@ def stats():
     if not prs or len(prs) != payload["total_count"]:
         raise RuntimeError("Partial results, keeping previous README")
     link = "https://github.com/search?" + urlencode(dict(q=SEARCH,type="pullrequests"))
-    return (f"Maintainers of **{len(repos)} public repositories** have merged "
-            f"[**{len(prs)} of my pull requests**]({link}), including Turkish translations "
+    return (f"I’ve had "
+            f"[**{len(prs)} pull requests**]({link}) merged across **{len(repos)} public repositories**, including Turkish translations "
             "for [Millennium](https://github.com/SteamClientHomebrew/Millennium/pull/1012), "
             "[OpenMouse](https://github.com/OpenMouse-Project/openmouse/pull/1065) "
             "and [Pilune](https://github.com/JunnDung/pilune/pull/25).")
